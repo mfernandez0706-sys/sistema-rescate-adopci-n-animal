@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar | Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Rescate Animal</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="rescates.html">Rescates</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="formulario">
+            <h2>Formulario de reporte</h2>
+
+            <form>
+                <label for="nombre">Nombre del reportante:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="tipo">Tipo de animal:</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Seleccione</option>
+                    <option>Perro</option>
+                    <option>Gato</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="ubicacion">Ubicación:</label>
+                <input type="text" id="ubicacion" name="ubicacion" required>
+
+                <label for="descripcion">Descripción del caso:</label>
+                <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+
+                <button type="submit" class="boton">Enviar reporte</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sistema de Rescate Animal</p>
+    </footer>
+
+</body>
+</html>

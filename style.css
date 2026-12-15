@@ -1,0 +1,172 @@
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f6f2;
+    color: #26382c;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: #276749;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.bienvenida {
+    background-color: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+/* TARJETAS CON CSS GRID */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+.tarjeta h3 {
+    color: #276749;
+    margin-bottom: 12px;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #38a169;
+    color: white;
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #276749;
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #276749;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* TABLETAS */
+@media screen and (max-width: 768px) {
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+}
+
+/* CELULARES */
+@media screen and (max-width: 480px) {
+    .encabezado {
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .bienvenida,
+    .formulario,
+    .tarjeta {
+        padding: 20px;
+    }
+
+    .contenedor {
+        width: 92%;
+        margin: 20px auto;
+    }
+}
