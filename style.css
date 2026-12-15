@@ -1,9 +1,15 @@
 
-/* ESTILOS GENERALES */
+/* =================================
+   ESTILOS GENERALES
+================================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -11,9 +17,12 @@ body {
     background-color: #f1f6f2;
     color: #26382c;
     line-height: 1.6;
+    min-height: 100vh;
 }
 
-/* ENCABEZADO */
+/* =================================
+   ENCABEZADO Y MENU
+================================= */
 .encabezado {
     background-color: #276749;
     color: white;
@@ -25,8 +34,14 @@ body {
     gap: 15px;
 }
 
+.encabezado h1 {
+    font-size: 28px;
+}
+
 .menu {
     display: flex;
+    align-items: center;
+    justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
 }
@@ -35,19 +50,26 @@ body {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
 }
 
 .menu a:hover {
-    text-decoration: underline;
+    background-color: #38a169;
 }
 
-/* CONTENEDOR */
+/* =================================
+   CONTENEDOR PRINCIPAL
+================================= */
 .contenedor {
     width: 90%;
     max-width: 1100px;
     margin: 35px auto;
 }
 
+/* =================================
+   BIENVENIDA
+================================= */
 .bienvenida {
     background-color: white;
     padding: 35px;
@@ -56,10 +78,17 @@ body {
     margin-bottom: 30px;
 }
 
-/* TARJETAS CON CSS GRID */
+.bienvenida h2 {
+    color: #276749;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   TARJETAS CON CSS GRID
+================================= */
 .tarjetas {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
 }
 
@@ -75,7 +104,9 @@ body {
     margin-bottom: 12px;
 }
 
-/* BOTONES */
+/* =================================
+   BOTONES
+================================= */
 .boton {
     display: inline-block;
     background-color: #38a169;
@@ -86,22 +117,28 @@ body {
     border-radius: 6px;
     text-decoration: none;
     cursor: pointer;
+    font-size: 15px;
 }
 
 .boton:hover {
     background-color: #276749;
 }
 
-/* FORMULARIO */
+/* =================================
+   FORMULARIO
+================================= */
 .formulario {
     background-color: white;
+    width: 100%;
     max-width: 650px;
     margin: auto;
     padding: 30px;
     border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
 }
 
 .formulario h2 {
+    color: #276749;
     margin-bottom: 20px;
 }
 
@@ -111,15 +148,31 @@ form {
     gap: 10px;
 }
 
-input, select, textarea {
+input,
+select,
+textarea {
     width: 100%;
     padding: 12px;
     border: 1px solid #bbb;
     border-radius: 6px;
     font-family: Arial, sans-serif;
+    font-size: 16px;
 }
 
-/* PIE DE PAGINA */
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #38a169;
+    border-color: #276749;
+}
+
+/* =================================
+   PIE DE PAGINA
+================================= */
 footer {
     background-color: #276749;
     color: white;
@@ -128,31 +181,51 @@ footer {
     margin-top: 40px;
 }
 
-/* TABLETAS */
+/* =================================
+   TABLETAS
+================================= */
 @media screen and (max-width: 768px) {
+
     .encabezado {
         flex-direction: column;
         text-align: center;
     }
 
     .tarjetas {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .contenedor {
         width: 94%;
     }
+
+    .bienvenida {
+        padding: 25px;
+    }
 }
 
-/* CELULARES */
+/* =================================
+   CELULARES
+================================= */
 @media screen and (max-width: 480px) {
+
     .encabezado {
         padding: 15px;
     }
 
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
     .menu {
         flex-direction: column;
-        gap: 10px;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .menu a {
+        width: 100%;
+        text-align: center;
     }
 
     .tarjetas {
@@ -165,8 +238,22 @@ footer {
         padding: 20px;
     }
 
+    .bienvenida h2 {
+        font-size: 21px;
+    }
+
     .contenedor {
         width: 92%;
         margin: 20px auto;
     }
+
+    .boton {
+        width: 100%;
+        text-align: center;
+    }
+
+    footer {
+        font-size: 14px;
+    }
 }
+
